@@ -31,11 +31,11 @@ Even a decent character-level model has to learn spelling, words and grammar fro
 
 **Logs**
 
-![alt text](output02M.png)
+![alt text](logs.png)
 
 **Output with 0.2M Parameters**
 
-![alt text](images/output02M.png)
+![alt text](output02M.png)
 
 ## Files
 
