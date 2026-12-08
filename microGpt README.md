@@ -35,7 +35,7 @@ Even a decent character-level model has to learn spelling, words and grammar fro
 
 **Output with 0.2M Parameters**
 
-![alt text](images\output02M.png)
+![alt text](images/output02M.png)
 
 ## Files
 
